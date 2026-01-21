@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>Meu Planner 💕</h1>
+  </header>
+
+  <main>
+    <section class="tab active" id="rotina">
+      <h2>Rotina Diária</h2>
+      <textarea placeholder="Começa às 06h..."></textarea>
+    </section>
+
+    <section class="tab" id="financas">
+      <h2>Finanças</h2>
+      <textarea placeholder="Anote gastos, ganhos..."></textarea>
+    </section>
+
+    <section class="tab" id="habitos">
+      <h2>Hábitos</h2>
+      <textarea placeholder="Hábitos do dia..."></textarea>
+    </section>
+
+    <section class="tab" id="casa">
+      <h2>Casa</h2>
+      <textarea placeholder="Organização da casa..."></textarea>
+    </section>
+  </main>
+
+  <nav class="menu">
+    <button onclick="openTab('rotina')">Rotina</button>
+    <button onclick="openTab('financas')">Finanças</button>
+    <button onclick="openTab('habitos')">Hábitos</button>
+    <button onclick="openTab('casa')">Casa</button>
+  </nav>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

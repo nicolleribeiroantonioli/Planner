@@ -1,0 +1,15 @@
+function openTab(id) {
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.classList.remove('active');
+  });
+  document.getElementById(id).classList.add('active');
+}
+
+// Salvamento automático
+document.querySelectorAll('textarea').forEach((area, index) => {
+  area.value = localStorage.getItem('planner_' + index) || '';
+
+  area.addEventListener('input', () => {
+    localStorage.setItem('planner_' + index, area.value);
+  });
+});
